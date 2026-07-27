@@ -1,2 +1,2 @@
 # JS
-JS mini projects
+JavaScript mini projects
