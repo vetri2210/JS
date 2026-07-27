@@ -1,0 +1,74 @@
+<style>
+*{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+table{
+    margin: auto;
+    text-align: center;
+}
+.save{
+    width: 100%;
+    background-color: aquamarine;
+}
+
+</style>
+
+<h1 style="margin: 50px;">STUDENT FORM</h1>
+
+
+<table border="1" id="ip" >
+    <tr>
+        <td>Name</td><td><input id="name" value="vetri">
+    </tr>
+    <tr>
+        <td>Age</td><td><input id="age" value="20">
+    </tr>
+    <tr>
+        <td>Gender</td>
+        <td>
+            <input type="radio" id="m" name="gender" value="Male">Male
+            <input type="radio" id="f" name="gender" value="Female">Female
+        </td>
+    </tr>
+    <tr>
+        <td>Email</td><td><input id="email" value="vetri@gmail.com">
+    </tr>
+    <tr>
+        <td colspan="2"><button onclick="save()" class="save">Save</button></td>
+    </tr>    
+</table>
+
+<table border="1" id="op" style="margin-top: 30px;">
+    
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Email</th>
+    <th>Action</th>
+
+</table>
+
+<script>
+
+   
+    function save(){
+         var n=document.getElementById("name").value
+        var a=document.getElementById("age").value
+        var g=document.getElementById("m").checked?"Male":"Female"
+        var e=document.getElementById("email").value
+    
+        var table=document.getElementById("op")
+        var entry=document.createElement("tr")
+        entry.innerHTML="<td>"+n+"</td>"+"<td>"+a+"</td>"+"<td>"+g+"</td>"+"<td>"+e+"</td>"+"<td><button onclick=deleteentry(event)>Delete</button></td>"
+        
+        table.append(entry)
+    }
+
+    function deleteentry(){
+        event.target.parentElement.parentElement.remove()
+    }
+
+</script>    
+

@@ -1,0 +1,26 @@
+<h1><b>GUESS THE NUMBER !!</b></h1>
+Enter your number:<input type="number" id="num">
+<button onclick="compare()">Guess</button>
+<p id="result"></p>
+<p id="score"></p>
+
+<script>
+    var a=Math.floor(Math.random()*10)+1
+    var b=document.getElementById("num")
+    var par=document.getElementById("result")
+    var score=document.getElementById("score")
+    var scr=10
+
+    function compare(){
+        if(a==b.value){
+            par.textContent="Your Are Right"
+            score.textContent="Score:"+ scr
+            alert("YOU WON !!!")
+        }
+        else{
+            par.textContent="You Are Incorrect"
+            --scr
+        }
+    }
+</script>
+    

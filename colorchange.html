@@ -1,0 +1,29 @@
+<style>
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ div{
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    
+ }
+</style>
+
+<div id="one"></div>    
+<button onclick="change()">Change Colour</button>
+
+<script>
+    var box=document.getElementById("one")
+
+    function change(){
+        if(box.style.backgroundColor=="blue"){
+            box.style.backgroundColor="red"
+        }
+        else{
+            box.style.backgroundColor="blue"
+        }
+    }
+
+</script>

@@ -1,0 +1,25 @@
+<input placeholder="enter event" id="ev">
+<button onclick="add()">Add</button>
+<h1>To-Do List</h1>
+    <ul id="list">
+        <li>grocery
+            <button onclick="deleteitem(event)" >Delete</button> 
+        </li>
+    </ul>
+
+<script>
+
+    var event=document.getElementById("ev")
+    var lst=document.getElementById("list")
+
+    function add(){
+        var item=document.createElement("li")
+        item.innerHTML=event.value+"<button onclick=deleteitem(event)>Delete</button>"
+        lst.append(item)
+    }
+
+    function deleteitem(event){
+        event.target.parentElement.remove()
+    }
+
+</script>
